@@ -1,25 +1,33 @@
 #include <iostream>
 
-using namespace std;
-
 int main() {
-	int i;
-	cout << "Input i:";
-	cin >> i;
+    std::cout << "Задание 1.Используя цикл while вычислить N = E(ai - bi)^2 (i = 1; i => 30)\nХаритончик Роман";
+    int i = 1;
+    double N = 0.0;
 
-	double a, b;
-	if (i % 2 != 0)
-	{
-		a = i;
-		b = i * i;
-	}
-	else {
-		a = i / 2.0;
-		b = i * i * i;
-	}
+    while (i <= 30) {
+        double a, b;
 
-	double N = 23 * (a - b) * (a - b);
-	cout << "N = " << N << endl;
+        if (i % 2 == 1) { 
+            a = i;
+        }
+        else { 
+            a = i / 2.0; 
+        }
 
-	return 0;
+        if (i % 2 == 1) {
+            b = i * i; 
+        }
+        else { 
+            b = i * i * i; 
+        }
+
+        N += (a - b) * (a - b);
+
+        i++; 
+    }
+
+    std::cout << "N = " << N << std::endl;
+
+    return 0;
 }
