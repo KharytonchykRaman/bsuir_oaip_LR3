@@ -2,7 +2,6 @@
 #include <cmath>
 using namespace std;
 
-// Функция f(x) = sin(x) + acos(x) - 1.5
 double f(double x) {
     return sin(x) + acos(x) - 1.5;
 }
