@@ -4,19 +4,23 @@
 using namespace std;
 
 int main() {
-	const double eps = 0.001;
+	cout << "Используя цикл do while найти сумму ряда с точностью e = 10^-3, общий член которого dn = 1 При составлении программы считать, что точность достигнута, если dn < e";
+	const double epsilon = 1e-3;
 	double sum = 0.0;
-	double term = 1.0;
-	int n = 0;
+	int n = 1;
+	double d_n;
 
 	do {
-		sum += term;
-		n++;
-		term /= n;
-	} while (term >= eps);
+		d_n = 1.0 / pow(2, n) + 1.0 / pow(3, n);
 
-	cout << "Sum is " << sum;
-	cout << "Number of members " << n;
+		sum += d_n;
+
+		n++;
+
+	} while (d_n >= epsilon);
+
+	cout << "Сумма ряда с точностью e = 10^(-3): " << sum << endl;
+	cout << "Количество учтённых членов: " << n - 1 << endl;
 
 	return 0;
 }
