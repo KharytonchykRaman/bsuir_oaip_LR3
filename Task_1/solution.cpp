@@ -2,7 +2,7 @@
 
 int main() {
     setlocale(LC_ALL, "Russian");
-    std::cout << "Задание 1.Используя цикл while вычислить N = E(ai - bi)^2 (i = 1; i => 30)\nХаритончик Роман";
+    std::cout << "Задание 1.Используя цикл while вычислить N = E(ai - bi)^2 (i = 1; i => 30)  Харитончик Роман\n";
     int i = 1;
     double N = 0.0;
 
