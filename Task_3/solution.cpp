@@ -2,6 +2,7 @@
 #include <cmath>
 
 int main() {
+    setlocale(LC_ALL, "Russian");
     std::cout << " Использую цикл for составить программу вычисления значенийфункции y = sin(x) - cos(x) на отрезке[A, B] в точках Xi = A + i * H,где H = (B - A) / M, M = 20, A = 0, B = pi / 2 Харитончик Роман";
     const double A = 0.0;
     const double PI = 3.14159265358979323846;
